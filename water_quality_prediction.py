@@ -358,7 +358,7 @@ def main(data_path):
 
     # Demonstration: new water sample from the paper
     new_sample = {
-        "ph": 6.1,
+        "ph": 7.2,
         "Hardness": 180.0,
         "Solids": 15000.0,
         "Chloramines": 7.0,
